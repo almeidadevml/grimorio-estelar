@@ -6,6 +6,8 @@ Uma sessão coordenadora do Claude Code distribui o trabalho entre cinco agentes
 
 [Veja como o projeto foi feito](./COMO-FOI-FEITO.md).
 
+Este repositório reúne a documentação pública do projeto. O código-fonte e os arquivos do Roblox Studio são privados.
+
 ## Em números
 
 | Indicador | Resultado |
@@ -50,9 +52,9 @@ docs/
   contratos/                      Interfaces e formatos usados pelos agentes
 ```
 
-## Como rodar os testes
+## Como os testes foram executados
 
-Com o projeto aberto no Roblox Studio, execute o comando abaixo na barra de comandos, em modo de edição.
+Durante o desenvolvimento, executei as suítes pelo TestRunner do projeto, na barra de comandos do Roblox Studio em modo de edição. O comando abaixo registra como os testes foram executados na cópia privada do jogo.
 
 ```lua
 return require(game.ServerScriptService.Tests.TestRunner).run()

@@ -8,6 +8,18 @@ Uma sessão coordenadora do Claude Code distribui o trabalho entre cinco agentes
 
 Este repositório reúne a documentação pública do projeto. O código-fonte e os arquivos do Roblox Studio são privados.
 
+## Competências demonstradas
+
+| Competência | Como apliquei no projeto |
+| --- | --- |
+| Desenvolvimento assistido por IA | Coordenei cinco agentes especializados com Claude Code, defini o escopo e os critérios de aceite e revisei as entregas. |
+| Integração de ferramentas com MCP | Usei a integração com o Roblox Studio para executar testes e construir o mapa com os agentes. |
+| Arquitetura e lógica de programação | Defini a separação entre dados, regras, rede e interface. O servidor valida as ações e calcula os resultados do combate. |
+| Persistência de dados | Usei DataStore para salvar perfis e armazenamento em memória para testar salvamento e migração. |
+| TDD e revisão de código | Estruturei o fluxo de teste, implementação e revisão. O TestRunner registrou 170 testes passando em 24 suítes. |
+| Planejamento e versionamento | Dividi o trabalho em etapas, defini contratos entre agentes e acompanhei as entregas com Git. |
+| Engenharia de prompts e arte generativa | Usei referências visuais aprovadas nos prompts para manter a consistência das artes do mapa. |
+
 ## Em números
 
 | Indicador | Resultado |
